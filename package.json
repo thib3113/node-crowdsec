@@ -30,16 +30,16 @@
         "@arethetypeswrong/cli": "0.18.5",
         "@eslint/eslintrc": "3.3.7",
         "@eslint/js": "10.0.1",
-        "@types/node": "26.6.6",
-        "@typescript-eslint/parser": "8.72.1",
-        "eslint": "10.13.0",
-        "eslint-config-prettier": "10.1.8",
+        "@types/node": "26.6.11",
+        "@typescript-eslint/parser": "8.74.0",
+        "eslint": "10.16.0",
+        "eslint-config-prettier": "10.1.9",
         "eslint-plugin-prettier": "5.5.7",
-        "prettier": "3.9.10",
+        "prettier": "3.10.2",
         "publint": "0.3.25",
         "ts-node": "10.9.2",
         "typedoc": "0.28.20",
         "typescript": "6.0.3"
     },
-    "packageManager": "pnpm@12.11.2+sha512.25a51652a196785af5f28bda6dfe8dc582ebefa4ac1d180221ce1390231c5fb76637822ea4b6e4633ce74acdcb0a77f725af11bad38177fdeddaee818a955cb9"
+    "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9"
 }
