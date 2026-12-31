@@ -65,6 +65,8 @@
       "groupName": "docker images"
     }
   ],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "assignees": ["thib3113"]
 }
